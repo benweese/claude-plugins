@@ -82,6 +82,10 @@ The repo allows only GitHub-owned actions plus an allow list (`anthropics/claude
 
 ## Development
 
+Secret scanning on commit: `npm install` (or `npm run prepare`) points Git at `.githooks/`, whose pre-commit hook runs
+gitleaks on the staged changes (pinned 8.30.1, the CI image's version) and then the privacy plugin's hook if one is
+installed. A finding blocks the commit; never use `--no-verify`. gitleaks also runs in CI (`gitleaks.yml`).
+
 ```bash
 claude plugin validate .                         # the marketplace
 claude plugin validate plugins/<name> --strict   # one plugin
