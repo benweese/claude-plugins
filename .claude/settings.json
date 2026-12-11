@@ -1,5 +1,10 @@
 {
-  "enabledPlugins": {
-    "mattpocock-skills@claude-plugins-official": true
-  }
+	"extraKnownMarketplaces": {
+		"benweese": { "source": { "source": "github", "repo": "benweese/claude-plugins" } }
+	},
+	"enabledPlugins": {
+		"mattpocock-skills@claude-plugins-official": true,
+		"privacy@benweese": true,
+		"guardrails@benweese": true
+	}
 }
