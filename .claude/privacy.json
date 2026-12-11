@@ -1,0 +1,6 @@
+{
+	"version": 1,
+	"commitHook": true,
+	"dollarAmounts": false,
+	"allowlist": ["git@github.com", "4111111111111111"]
+}
