@@ -30,7 +30,10 @@ jobs:
             fi
           done
           exit $fail
-      - run: npm install -g @anthropic-ai/claude-code
+      # Pinned: an unpinned install picked up 2.1.341, whose --strict validate turns a bin/ warning into an error on
+      # accessibility, privacy and qa (2.1.332 and 2.1.346 pass). Bump it by hand: run `claude plugin validate
+      # plugins/<name> --strict` for every plugin with the new version first.
+      - run: npm install -g @anthropic-ai/claude-code@2.1.346
       - name: Validate the marketplace
         run: claude plugin validate .
       - name: Validate each plugin (strict)
