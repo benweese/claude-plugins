@@ -1,0 +1,8 @@
+{
+	"name": "claude-plugins",
+	"private": true,
+	"description": "benweese Claude Code plugin marketplace. No dependencies; this file only sets up the git hook.",
+	"scripts": {
+		"prepare": "git config core.hooksPath .githooks || echo \"warning: could not set core.hooksPath; run: git config core.hooksPath .githooks\" >&2"
+	}
+}
