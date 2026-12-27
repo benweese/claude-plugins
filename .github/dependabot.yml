@@ -5,6 +5,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      # init and analyze must run the same version, so they have to move in one PR.
+      codeql:
+        patterns: ["github/codeql-action*"]
   # Container images the workflows run with `docker run`, pinned by tag + digest in .github/docker/<tool>/Dockerfile.
   - package-ecosystem: docker
     directories:
