@@ -31,7 +31,7 @@ test("every `uses:` in every workflow is pinned to a commit SHA (or a docker ima
 // same as that setting. "*" = allow-listed by name (the workflow still pins an exact SHA); a SHA = only that commit.
 // oven-sh/setup-bun@* is allow-listed too: claude-code-action runs it inside its composite action.
 const ALLOWED_OWNERS = ["actions", "github"];
-const ALLOW_LIST = { "anthropics/claude-code-action": "*", "skill-bench/skill-eval-action": "32cb44e77cf3147ebbe140a953065e0ac89eddb6" };
+const ALLOW_LIST = { "anthropics/claude-code-action": "*", "skill-bench/skill-eval-action": "085db8800d23780d0bd52ebf5ba1b4313caf27c7" };
 
 test("workflows match the repo's Actions policy: GitHub-owned or allow-listed actions, no docker:// steps", () => {
 	const dir = path.join(ROOT, ".github", "workflows");
